@@ -14,7 +14,7 @@ In addition of these we would explore some of the angularJs and jquery based. Th
 
 ## 2. Standardization: 
 
-**Lazy Loading:** We will use [ngInfiniteScroll](https://github.com/sroze/ngInfiniteScroll) for lazy loading. We will fetch 12 items on every single hit. 
+**Lazy Loading:** We will use [ngInfiniteScroll](https://github.com/sroze/ngInfiniteScroll) for lazy loading. We will fetch 10 items on every single hit. 
 
 **Caching:** Caching will be done by buildfire API mainly. It includes Image caching API buildfire.imageLib.
 
