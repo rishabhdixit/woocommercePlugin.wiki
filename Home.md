@@ -25,7 +25,7 @@ In addition of these we would explore some of the angularJs and jquery based. Th
 ### 3. DataBase Model: 
 Database model is not directly exposed to the user. BuildFire provides buildfire.datastore to fetch and update data on server. It is black box for user. Think of it like for every user there will be separate database. The database should be unique as appId,pluginId, instanceId, tag and obj. Here the composite key of appId and pluginId should be every single app.
 
-Here for mediaCenterManualEntries plugin there will be two tags.
+Here for wooCommerce plugin there will be only one tag.
 * wooCommerce
 **{tagname: wooCommerceInfo}:**
 
